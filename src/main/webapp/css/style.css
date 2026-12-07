@@ -1,0 +1,104 @@
+body {
+    background-color: #f4f6f9;
+}
+
+.calendrier-grille {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.calendrier-entete {
+    text-align: center;
+    font-weight: 700;
+    padding: 10px 4px;
+    background-color: #212529;
+    color: #ffffff;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+
+.calendrier-case {
+    min-height: 110px;
+    border-radius: 8px;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid #dee2e6;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+/* Le bouton remplit toute la cellule de la grille (le formulaire est l'élément de grille) */
+.case-form {
+    margin: 0;
+    display: flex;
+}
+
+button.calendrier-case {
+    flex: 1;
+    width: 100%;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.case-mois-courant {
+    background-color: #e8f1ff;
+    border-color: #b6d4fe;
+    color: #084298;
+}
+
+.case-mois-courant:hover,
+.case-mois-courant:focus-visible {
+    background-color: #cfe2ff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(13, 110, 253, 0.15);
+}
+
+.case-mois-courant:focus-visible {
+    outline: 2px solid #0d6efd;
+    outline-offset: 2px;
+}
+
+.case-aujourdhui {
+    background-color: #cfe2ff;
+    border: 2px solid #0d6efd;
+}
+
+.case-vide {
+    background-color: #e9ecef;
+    border-color: #dee2e6;
+    opacity: 0.6;
+}
+
+.numero-jour {
+    font-weight: 700;
+    font-size: 1.05rem;
+    align-self: flex-start;
+}
+
+.contenu-case {
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: auto 0;
+    align-self: center;
+}
+
+@media (max-width: 576px) {
+    .calendrier-grille {
+        gap: 4px;
+    }
+    .calendrier-case {
+        min-height: 75px;
+        padding: 4px;
+    }
+    .calendrier-entete {
+        font-size: 0.75rem;
+        padding: 6px 2px;
+    }
+    .numero-jour {
+        font-size: 0.85rem;
+    }
+}
