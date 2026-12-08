@@ -102,3 +102,20 @@ button.calendrier-case {
         font-size: 0.85rem;
     }
 }
+
+a.calendrier-case {
+    text-decoration: none;
+    color: inherit;
+}
+
+.occupation-nulle   { background-color: #ffffff; }
+.occupation-faible  { background-color: #fde2e2; }
+.occupation-moyenne { background-color: #f8a5a5; }
+.occupation-pleine  { background-color: #e35d5d; color: #fff; }
+.case-fermee        { background-color: #e9ecef; color: #6c757d; }
+
+.logo {
+    height: 50px;
+    width: auto;
+    object-fit: contain;
+}
